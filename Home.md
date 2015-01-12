@@ -6,8 +6,7 @@ Contributions & authoring to codebase provided by Trossen Robotics, Farrell Robo
 
 All code within project is GPL GNU v3.
 
-Original source code can be found here: https://sourceforge.net/projects/darwinop/
-
-Original Development Documentation is very useful for those just starting out, and can be found here: http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development.htm
-
-http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development/framework.htm
+References and recommended reading:
+* [Original Darwin-OP Framework source code](https://sourceforge.net/projects/darwinop/)
+* [Darwin-OP Development Documentation](http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development.htm)
+* [Darwin-OP Framework Documentation](http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development/framework.htm)
