@@ -1,3 +1,5 @@
+### [[Home]]
+
 **Guides**
 * [[Quickstart Guide]]
 * [[Dynamixel Information]]
