@@ -1,4 +1,4 @@
-## Overview of ps3_demo
+# Overview of ps3_demo
 
 * [ps3_demo project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/ps3_demo)
 
