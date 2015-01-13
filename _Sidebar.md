@@ -1,7 +1,6 @@
-***[[Home]]***
-
 **Guides**
-* [[Data]]
+* [[Quickstart Guide]]
+* [[Dynamixel Information]]
 
 
 **HR-OS5 Framework**
