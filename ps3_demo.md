@@ -2,7 +2,7 @@
 
 * [ps3_demo project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/ps3_demo)
 
-This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. Please note, this is an experimental program which does not have state-tracking enabled, so it is possible to damage the robot if you are not careful with the controls (ie: attempt walking while sitting). This will be fixed next release.
+This project allows the use of a Sony PS3 SixAxis Bluetooth gamepad to control basic functions of the robot. Please note, this is a very rough and unfinished demo mostly used for a few basic demonstrations.  Use this demo with extreme caution and read through all of the documentation before running it. It IS possible to damage the robot if you are not careful with the controls (ie: attempt walking while sitting). The next release will greatly simplify the control of the robot, and will include safety failsafes and a state-check to make sure improper actions cannot be triggered.
 
 # Getting Started
 
@@ -29,14 +29,23 @@ The Makefile for ps3_demo is found here:
 
 To compile ps3_demo: `make all`
 
-### Starting ps3_demo
+### ps3_demo walkthrough
+
+Note: It is highly recommended that you have a 2nd person 'spot' the robot while you are getting accustomed to it, and especially during your initial power on and testing.
+
 1. Make sure the robot is in a sitting position, squatting on its haunches. This is the sitting position found in rme motion page 15. Arms should be free-moving and not caught on cables or surroundings. 
 2. Make sure to disconnect the USB cable from the Sixaxis and Robot prior to trying to connect.
-3. To start the demo, execute the start_ps3_demo script. This will move the robot into the sitting position and await for a connection with the Sixaxis before continuing.
+3. To start the demo, execute the start_ps3_demo script. `& sudo ./start_ps3_demo` This will move the robot into the sitting position and await for a connection with the Sixaxis before continuing.
 4. Press the PS button on the Sixaxis controller. All 4 LEDs should blink rapidly until connection is made to the robot. Upon connection the Sixaxis will vibrate once and then assign a single LED to indicate channel. Press the PS button again to toggle standby mode, when in standby the robot will not respond to commands and all 4 LEDs will sequentially light up indicating standby. DO NOT set down the controller before putting it into standby mode.
-5. Refer to button mappings and controls section for assignments. 
+5. From the robot's sitting position, press Triangle to move the robot into Walk Ready.
+6. Once in Walk Ready position, use the Right Joystick to test head movement. If the head is colliding with any of the frame or 3D shell components, you may need to adjust the CW/CCW Angle limits of the head servos using the `dxl_monitor` utility.
+7. Press R1 to initiate an Action Page Play. When this completes, the robot will be in the standing position. Press Triangle to go back to Walk Ready. 
+8. From Walk Ready, press 'D-Pad Up' to turn the Walking Cycle On. The robot should be taking steps in place, moving forward very slightly. If the robot is not stably walking in place, press 'D-Pad Down' to stop the Walking Cycle immediately. 
+9. With the Walk Cycle turned on, very slowly push the Right Joystick forward to walk the robot forward. Slowly bring the joystick back to center. Slowly push the Right Joystick Left to test turning. Return to center and press 'D-Pad Down' to stop the Walking Cycle.
+10. Press the 'X' button to sit the robot down.
+11. Run `$ sudo ./stop_ps3_demo` to end the demo.
 
-# Sixaxis controller button mapping
+# Sixaxis controller mapping
 * Cross - Sit
 * Triangle - Walk Ready Mode/Stand
 * PS Button - Toggle Standby
@@ -54,7 +63,8 @@ To compile ps3_demo: `make all`
 * From Walk Ready position, any buttons bound to an action can be pressed. The robot will return to a Standing position at the end of any action. 
 * Before turning Walk Cycle On, press Triangle to go from Sitting/Standing to Walk Ready. This prevents the robot from jumping directly into a walk. 
 * Triangle should be pressed every time before turning Walk Cycle On. This can be used to reset the robot to it's Walk Ready position, which is used as 'home base' for actions and walking.
-* To walk the robot, press '**Triangle**' to go to Walk Ready, and then press '**D-Pad Up**'
+* To walk the robot, press Triangle to go to Walk Ready, and then press 'D-Pad Up' to turn the Walking Cycle On. 'D-Pad Down' will turn Walking Cycle Off. When Walking Cycle is On, the Left Joystick will control the movement of the robot- forward, backward, turn left, and turn right. 
+* Do not rapidly move either Joystick around, as this can cause the robot to become unstable. Smooth, minor movements and adjustments make for a smoother ride. 
 
 
 # References
