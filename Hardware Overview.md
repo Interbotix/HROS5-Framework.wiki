@@ -1,7 +1,7 @@
 ### Robot Hardware Architecture
 * Main CPU - This is the Intel NUC SBC (Single Board Computer), and is robot's main CPU which runs an Ubuntu OS. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
 * Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. It also handles power management of the Dynamixels, IO breakouts, serial communications, and hosts the robot's IMU (Intertial Measurement Unit) for balance. Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
-* Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See Dynamixel Robot Actuators below for more information.
+* Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See [Dynamixel Robot Actuators](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) below for more information.
 
 ### Power Connections
 * The main power switch is located between the legs, on the underside of the torso. Flip the switch towards the front of the robot to enable main power, flip the switch towards the rear of the robot to disable main power. Do not attempt to disable power while robot is actively walking, rather pull the power plug from the back of the robot in case of emergency or uprising. 
@@ -43,5 +43,4 @@ The HR-OS5 Humanoid Research Robot uses the following Dynamixel Servos:
 More information on Dynamixel communication protocols and specifications can be found on the links above, or directly from the [Robotis e-Manual website](http://support.robotis.com/en/techsupport_eng.htm#product/dxl_main.htm).
 
 * [DXL 1.0 Communication Protocol](http://support.robotis.com/en/techsupport_eng.htm#product/dynamixel/dxl_communication.htm)
-
 
