@@ -1,3 +1,8 @@
+### Robot Hardware Architecture
+* Main CPU - This is the Intel NUC SBC (Single Board Computer), and is robot's main CPU which runs an Ubuntu OS. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
+* Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. It also handles power management of the Dynamixels, IO breakouts, serial communications, and hosts the robot's IMU (Intertial Measurement Unit) for balance. Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
+* Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See Dynamixel Robot Actuators below for more information.
+
 ### Power Connections
 * The main power switch is located between the legs, on the underside of the torso. Flip the switch towards the front of the robot to enable main power, flip the switch towards the rear of the robot to disable main power. Do not attempt to disable power while robot is actively walking, rather pull the power plug from the back of the robot in case of emergency or uprising. 
 * This main power switch harness handles switching the main power on/off. The output goes to the robot's Subcontroller, which in turn supplies power to the Intel NUC SBC. The input of this connection is the Black/Red power cable terminated in a Male Deans T-Connector plug coming out of the back of the robot's torso. 
@@ -15,4 +20,28 @@
 * The robot can be configured to automatically power on the NUC when the main power is applied by going into the BIOS (F2 key at POST) of the NUC and configuring:
  `Advanced Options > Power > After Power Failure: Power On`
 * [Intel NUC BIOS Glossary.](http://download.intel.com/support/motherboards/desktop/sb/biosglossary_nuc_v02.pdf)
+
+
+### Dynamixel Robot Servos
+
+Robotis Dynamixels are the top-tier actuator choice in the industry for researchers and universities Dynamixel actuators have been used by every major university, research lab, military & government research lab, and robotic competition worldwide. Each Smart Actuator has an onboard microprocessor to facilitate bus communication, positional feedback, temperature & load monitoring. The casing of each servo is built specifically with robotics in mind, providing easy to use mounting rails and a comprehensive bracket system available for building robotic limbs. TTL and RS-485 serial communication allows for daisy-chainable bus connections at up to 1-3mbps. In addition, the Dynamixel’s onboard MCU has a set of user customizable features, allowing users to tune the servos in specifically for their application.
+
+* Dedicated onboard MCU
+* Adjustable torque, speed, and response
+* Position, load, voltage, temperature feedback
+* Daisy-chainable Serial Communication
+* Wide range of sizes, strengths, and communication options
+* Modular mounting design with comprehensive brackets and
+frames
+* 3D models, dimensional drawings, full documentation available
+
+The HR-OS5 Humanoid Research Robot uses the following Dynamixel Servos:
+* 12x [MX-106T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-106t-dynamixel-robot-servo.aspx)
+* 6x [MX-64T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-64t-dynamixel-robot-servo.aspx)
+* 2x [MX-28T Dynamixel Actuator](http://www.trossenrobotics.com/p/mx-28t-dynamixel-robot-servo.aspx)
+
+More information on Dynamixel communication protocols and specifications can be found on the links above, or directly from the [Robotis e-Manual website](http://support.robotis.com/en/techsupport_eng.htm#product/dxl_main.htm).
+
+* [DXL 1.0 Communication Protocol](http://support.robotis.com/en/techsupport_eng.htm#product/dynamixel/dxl_communication.htm)
+
 
