@@ -1,7 +1,7 @@
 ### Robot Hardware Architecture
 * [Main CPU](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#intel-nuc-sbc) - This is the [Intel NUC D54250WYB SBC](http://www.intel.com/content/www/us/en/nuc/nuc-board-d54250wyb.html), and is robot's main CPU which runs an Ubuntu 14.04 LTS Operating System. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
-* Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
-* Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See [Dynamixel Robot Actuators](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) below for more information.
+* [Subcontroller](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#subcontroller) - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
+* [Dynamixels](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) - These are the actuators which comprise the majority of the robot's internal structure and joints. They communicate on a 1-3mbps half-duplex TTL serial bus, connected to the Main CPU through the Subcontroller.
 
 ### Power Connections
 * The main power switch is located between the legs, on the underside of the torso. Flip the switch towards the front of the robot to enable main power, flip the switch towards the rear of the robot to disable main power. Do not attempt to disable power while robot is actively walking, rather pull the power plug from the back of the robot in case of emergency or uprising. 
@@ -10,10 +10,10 @@
 
 ### LiPo battery power
 * [LiPo Battery Guide](http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide)
-* Battery power can be supplied to the robot for untethered use via the integrated pair of 2S 7.4v 2000mAh LiPo batteries. These two batteries are connected in series using the Y-Splitter Series LiPo Cable supplied. The Y-Splitter has two Male T-Connector plugs and one Female T-Connector plug. The Male plugs are connected to each respective battery pack, and the Female plug is connected to the main power input. (Picture)
-* Always use a LiPo Battery monitor when operating the robot on untethered battery power. If the batteries are drained too low, the robot will become unstable and the batteries can be damaged. 
+* Battery power can be supplied to the robot for untethered use via the integrated pair of 2S 7.4v 2000mAh LiPo batteries. These two batteries are connected in series using the supplied Y-Splitter Series LiPo Cable. The Y-Splitter has two Male T-Connector plugs and one Female T-Connector plug. The Male plugs are connected to each respective battery pack, and the Female plug is connected to the main power input. (Picture)
+* Always use a LiPo Battery Monitor when operating the robot on untethered battery power. If the batteries are drained too low, the robot will become unstable and the batteries can be damaged. 
 * Please use caution charging or using LiPo Batteries. These batteries can cause fires if improperly used, charged, or discharged. We recommend removing the batteries prior to charging the robot, and to never leave the batteries unattended while charging.
-
+* If the LiPo Battery Monitor signals alarm indicating low voltage: immediately cease operation of the robot, move into a sitting position, and initiate a complete shut down before turning off main power switch. 
 
 ### Intel NUC SBC
 * The Intel NUC SBC (main CPU board) power button is located on the front-right corner of the board. By default, this must be pressed briefly to initiate a boot-up of the NUC. It can be reached through the right-side venting holes of the torso shelling using the included hex driver. 
@@ -55,4 +55,3 @@ The HR-OS5 Humanoid Research Robot uses the following Dynamixel Servos:
 More information on Dynamixel communication protocols and specifications can be found on the links above, or directly from the [Robotis e-Manual website](http://support.robotis.com/en/techsupport_eng.htm#product/dxl_main.htm).
 
 * [DXL 1.0 Communication Protocol](http://support.robotis.com/en/techsupport_eng.htm#product/dynamixel/dxl_communication.htm)
-
