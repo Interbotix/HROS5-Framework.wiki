@@ -1,4 +1,4 @@
-### SketchFab.com 3D Model Downloads
+### SketchFab 3D Model Viewer
 * [HR-OS5 Research Humanoid - Full Assembly w/ Jack Shelling](https://skfb.ly/CBqw)
 * HR-OS5 Research Humanoid - Endoskeleton Only
 
