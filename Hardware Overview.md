@@ -1,5 +1,5 @@
 ### Robot Hardware Architecture
-* Main CPU - This is the [Intel NUC SBC](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#intel-nuc-sbc), and is robot's main CPU which runs an Ubuntu OS. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
+* [Main CPU](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#intel-nuc-sbc) - This is the [Intel NUC D54250WYB SBC](http://www.intel.com/content/www/us/en/nuc/nuc-board-d54250wyb.html), and is robot's main CPU which runs an Ubuntu 14.04 LTS Operating System. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
 * Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
 * Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See [Dynamixel Robot Actuators](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) below for more information.
 
