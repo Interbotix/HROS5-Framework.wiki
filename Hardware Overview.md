@@ -1,6 +1,6 @@
 ### Robot Hardware Architecture
-* Main CPU - This is the Intel NUC SBC (Single Board Computer), and is robot's main CPU which runs an Ubuntu OS. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
-* Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. It also handles power management of the Dynamixels, IO breakouts, serial communications, and hosts the robot's IMU (Intertial Measurement Unit) for balance. Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
+* Main CPU - This is the [Intel NUC SBC](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#intel-nuc-sbc), and is robot's main CPU which runs an Ubuntu OS. The HR-OS5 Framework is installed to the OS to communicate to the Subcontroller.
+* Subcontroller - This is the Arbotix-Pro/CM-730 ARM subcontroller. The Subcontroller acts as the main interface of the Main CPU to the robot's servos, sensors, and communications. 
 * Dynamixels - These are the actuators which comprise the majority of the robot's internal structure and joints. See [Dynamixel Robot Actuators](https://github.com/Interbotix/HROS5-Framework/wiki/Hardware-Overview#dynamixel-robot-servos) below for more information.
 
 ### Power Connections
@@ -20,6 +20,18 @@
 * The robot can be configured to automatically power on the NUC when the main power is applied by going into the BIOS (F2 key at POST) of the NUC and configuring:
  `Advanced Options > Power > After Power Failure: Power On`
 * [Intel NUC BIOS Glossary.](http://download.intel.com/support/motherboards/desktop/sb/biosglossary_nuc_v02.pdf)
+
+### Subcontroller
+* The Subcontroller handles power management & Communication with the Dynamixels, I/O breakouts, serial communications, and contains the robot's IMU (Intertial Measurement Unit) for balance. 
+* Commands are sent to it using the Dynamixel protocol, interfacing to the main computer via a serial USB connection `/dev/ttyUSB0`
+* The Subcontroller interfaces with the HR-OS5 Framework using the [CM730 Library](https://github.com/Interbotix/HROS5-Framework/blob/master/Framework/src/CM730.cpp) within the Framework folder, and the [LinuxCM730](https://github.com/Interbotix/HROS5-Framework/blob/master/Linux/build/LinuxCM730.cpp) Library to handle OS-specific functions.
+* Beta HR-OS5 units shipped with the Robotis CM-730 subcontroller, which is being replaced by the Arbotix-Pro. Software and general usage should be very similar between the two, more details will be available upon release of Arbotix-Pro.
+
+Additional Info:
+* [CM730 & PlatformCM730 Darwin-OP Code Reference](
+http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development/framework/reference/cm730.htm)
+* [LinuxCM730 Code Reference](http://support.robotis.com/en/techsupport_eng.htm#product/darwin-op/development/framework/platform_porting/linux/linuxcm730.htm)
+* [CM-730 Hardware Specifications & Register Table](http://support.robotis.com/en/product/darwin-op/references/reference/hardware_specifications/electronics/sub_controller_(cm-730).htm)
 
 
 ### Dynamixel Robot Servos
