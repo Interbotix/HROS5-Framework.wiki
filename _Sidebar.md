@@ -1,7 +1,7 @@
 ### [[Home]]
 
 **Guides**
-* [[Overview]]
+* [[Hardware Overview]]
 * [[Quickstart Guide]]
 * [[Dynamixel Information]]
 
