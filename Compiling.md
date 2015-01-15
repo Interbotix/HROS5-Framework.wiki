@@ -1,6 +1,6 @@
 ##Make Instructions
 
-###The Makefile for the core libraries is found here:
+###The Makefile for the core library is found here:
  
 `HROS5-Framework/Linux/build`
 
