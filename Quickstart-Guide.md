@@ -1,4 +1,4 @@
-
+Please read through the [[Hardware Overview]] before starting this QuickStart Guide.
 
 ### Initial Power On & Test
 
