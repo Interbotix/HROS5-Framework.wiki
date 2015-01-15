@@ -1,8 +1,9 @@
 ### [[Home]]
 
-**Guides**
+**Guides & General Info**
 * [[Quickstart Guide]]
 * [[Hardware Overview]]
+* [[3D Models]]
 
 **HR-OS5 Framework**
 * [[Data]]
