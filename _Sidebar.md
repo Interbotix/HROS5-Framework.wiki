@@ -4,6 +4,7 @@
 * [[Quickstart Guide]]
 * [[Hardware Overview]]
 * [[3D Models]]
+* [[Troubleshooting]]
 
 **HR-OS5 Framework**
 * [[Data]]
