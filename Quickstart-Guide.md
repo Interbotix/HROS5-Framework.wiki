@@ -36,30 +36,48 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 `$ sudo git clone https://github.com/Interbotix/HROS5-Framework.git`
 
 * Change directory to HROS5-Framework: `$ cd /HROS5-Framework`
-* Set file permissions for the Framework directory: `$ chmod -R robot.robot .`
+* Set file permissions for the Framework directory: `$ chown -R robot.robot .`
 
-### Build Framework Libraries
+### Build Framework Libraries & Projects
 
-1) Compile Libraries
+1) [[Compiling]] Framework Libraries
 
 * The Makefile for the core library is found here:
  
 `/HROS5-Framework/Linux/build`
 
 * Change directory in Terminal to build folder: `$ cd /HROS5-Framework/Linux/build`
-* Compile core framework libraries: `$ make all`
-* Ensure that no errors exit the compile process, and that the `darwin.a` library object has been created: `$ ls /HROS5-Framework/Linux/
+* Compile core framework libraries: `$ sudo make all`
+* Ensure that no errors exit the compile process, and that the `darwin.a` library object has been created: `$ ls /HROS5-Framework/Linux/lib`
 
-To compile core framework libraries: `$ make all`
+2) Compiling [[dxl_monitor]] & Network Scan
 
-Any time changes are made to core libraries, you will need to recompile: `$ make clean && make all`
+The dxl_monitor project is a diagnostic tool that allows us to scan the Subcontroller's Dynamixel TTL network and returns the results of the servo IDs found. It can also be used to modify servo properties stored in the register table.
 
+* The Makefile for dxl_monitor is found here:
 
+`/HROS5/Linux/project/dxl_monitor/`
 
-###The Makefile for projects & utilities is found here: 
+* Change directory in Terminal to project folder: `$ cd /HROS5-Framework/Linux/project/dxl_monitor`
+* Compile dxl_monitor: `$ sudo make`
+* Ensure that no errors exit the compile process, and that the `dxl_monitor` program has been created inside the folder.
+* To run dxl_monitor: `$ sudo ./dxl_monitor`
+* Perform a Dynamixel network scan: `> scan`
+* This should return the 'OK' status of Servo IDs 1-20, and the Subcontroller ID of 200. If any of these show up as failed, please see [[Troubleshooting]] for assistance.
+* If you encounter an 'Failed to connect to CM730' error, please see [[Troubleshooting]].
 
-`HROS5-Framework/Linux/project` 
+If all 20 servos show up on network scan as 'OK', your robot is properly recognizing all servos and should be ready for motion page playback testing. Type `exit` to exit program and return to Terminal prompt.
 
-To compile projects & utilities: `make all` in the respective project folders.
+2) Compiling [[rme]] & Testing Action playback
 
-Any time changes are made to projects, you will need to recompile: `make clean && make all`
+The project `rme` is an application that allows for the capture and playback of servo animations. Standing, Sitting, Walk Ready, Gestures & Animations are created within this program, and then the motion pages can be played back by calling the Action module functions within the Framework. 
+
+* The Makefile for rme is found here:
+
+`/HROS5/Linux/project/rme/`
+
+* Change directory in Terminal to project folder: `$ cd /HROS5-Framework/Linux/project/rme`
+* Compile rme: `$ sudo make`
+* Ensure that no errors exit the compile process, and that the `rme` program has been created inside the folder.
+* To run rme: `$ sudo ./rme`
+* A terminal screen with a table of data will be drawn. The left-most columns show the servo IDs, and the STEP0
