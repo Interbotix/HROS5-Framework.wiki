@@ -10,7 +10,7 @@
 
 ### LiPo battery power
 * [LiPo Battery Guide](http://learn.trossenrobotics.com/index.php/getting-started-with-the-arbotix/11-lipo-battery-guide)
-* Battery power can be supplied to the robot for untethered use via the integrated pair of 2S 7.4v 2000mAh LiPo batteries. These two batteries are connected in series using the supplied Y-Splitter Series LiPo Cable. The Y-Splitter has two Male T-Connector plugs and one Female T-Connector plug. The Male plugs are connected to each respective battery pack, and the Female plug is connected to the main power input. (Picture)
+* Battery power can be supplied to the robot for untethered use via the integrated pair of 2S 7.4v 4000mAh LiPo batteries. These two batteries are connected in series using the supplied Y-Splitter Series LiPo Cable. The Y-Splitter has two Male T-Connector plugs and one Female T-Connector plug. The Male plugs are connected to each respective battery pack, and the Female plug is connected to the main power input. (Picture)
 * Always use a LiPo Battery Monitor when operating the robot on untethered battery power. If the batteries are drained too low, the robot will become unstable and the batteries can be damaged. 
 * Please use caution charging or using LiPo Batteries. These batteries can cause fires if improperly used, charged, or discharged. We recommend removing the batteries prior to charging the robot, and to never leave the batteries unattended while charging.
 * If the LiPo Battery Monitor signals alarm indicating low voltage: immediately cease operation of the robot, move into a sitting position, and initiate a complete shut down before turning off main power switch. 
