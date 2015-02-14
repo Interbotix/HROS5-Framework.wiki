@@ -1,4 +1,6 @@
-# Overview of node_server - Node.js API Server for HR-OSX Humanoid Robots. 
+# Overview of node_server
+
+**Node.js API Server for HR-OSX Humanoid Robots**
 
 * [node_server project](https://github.com/Interbotix/HROS5-Framework/tree/master/Linux/project/node_server)
 
