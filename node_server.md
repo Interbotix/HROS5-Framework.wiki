@@ -21,21 +21,31 @@ Dependencies: (installed via package.json file)
 * GCC
 
 Change Directory to your node_server project folder:
+
 `$ cd path/to/HROSXFramework/Linux/project/node_server`
 
 Install dependencies via npm install, using package.json file within node_server:
+
 `$ npm install`
+
 This installs socket.io, ffi, node-gyp, and grunt.
 
+
 To launch the node_server app.js program:
+
 `$ node app.js`
 
 **Optional:**
 If you would like to build a minimal version of the node server, dev dependencies are required:
+
 `$ npm install --dev`
+
 Lint node.js install:
+
 `$ grunt`
+
 To launch the minimized node_server app.js program:
+
 `$ node node-app.min.js`
 
 ### node_server start on boot
