@@ -14,7 +14,7 @@
 **HR-OS5 Projects**
 * [[dxl_monitor]]
 * [[rme]]
-* [[API Node.js Server]]
+* [[node_server]]
 * [[walk_tuner]]
 * [[ps3_demo]]
 * [[cmd_demo]]
