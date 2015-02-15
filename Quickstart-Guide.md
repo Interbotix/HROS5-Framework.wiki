@@ -24,6 +24,8 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 
 * Open Terminal
 
+`$ sudo apt-get update && sudo apt-get upgrade`
+
 `$ sudo apt-get install build-essential git libncurses5-dev libjpeg-dev mplayer mplayer-skins`
 
 `$ sudo apt-get install bluez-utils bluez-compat bluez-hcidump libusb-dev libbluetooth-dev joystick`
