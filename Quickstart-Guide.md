@@ -38,7 +38,7 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 `$ sudo git clone https://github.com/Interbotix/HROS5-Framework.git`
 
 * Change directory to HROS5-Framework: `$ cd /HROS5-Framework`
-* Set file permissions for the Framework directory: `$ chown -R robot.robot .`
+* Set file permissions for the Framework directory: `$ sudo chown -R robot.robot .`
 
 ### Build Framework Libraries & Projects
 
