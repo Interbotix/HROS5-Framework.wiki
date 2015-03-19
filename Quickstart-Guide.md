@@ -58,7 +58,7 @@ The dxl_monitor project is a diagnostic tool that allows us to scan the Subcontr
 
 * The Makefile for dxl_monitor is found here:
 
-`/HROS5/Linux/project/dxl_monitor/`
+`/HROS5-Framework/Linux/project/dxl_monitor/`
 
 * Change directory in Terminal to project folder: `$ cd /HROS5-Framework/Linux/project/dxl_monitor`
 * Compile dxl_monitor: `$ sudo make`
