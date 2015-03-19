@@ -76,7 +76,7 @@ The project `rme` is an application that allows for the capture and playback of 
 
 * The Makefile for rme is found here:
 
-`/HROS5/Linux/project/rme/`
+`/HROS5-Framework/Linux/project/rme/`
 
 * Change directory in Terminal to project folder: `$ cd /HROS5-Framework/Linux/project/rme`
 * Compile rme: `$ sudo make`
