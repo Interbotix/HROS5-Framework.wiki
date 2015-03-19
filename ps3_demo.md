@@ -27,7 +27,7 @@ The Makefile for ps3_demo is found here:
 
 `HROS5-Framework/Linux/project/ps3_demo` 
 
-To compile ps3_demo: `make all`
+To compile ps3_demo: `sudo make all`
 
 ### ps3_demo walkthrough
 
