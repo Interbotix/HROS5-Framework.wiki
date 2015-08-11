@@ -35,7 +35,43 @@ To launch the node_server app.js program:
 
 `$ node app.js`
 
-**Optional:**
+### Socket requests
+You can use the socket.io npm module to send requests to the node server. 
+
+[See client side javascript API](https://github.com/dalner/HROS-node-client)
+
+[See client side javascript API hello world](https://github.com/dalner/helloworld-HROS-node-client)
+
+Basic syntax:
+
+`socket.emit('command', parameter)`
+
+#### Command options (Client->Server)
+`socket.emit('initialize')`  
+Sets core actions, initializes the servos and sits the robot
+
+`socket.emit('servoshutdown')`  
+Sits robot and turns off servos
+
+`socket.emit('disconnect')`  
+Safely disconnect from server (sits robot)
+
+`socket.emit('action', integer/string)`  
+Calls page number from rme, or string name from list of core actions
+
+`socket.emit('walktoggle', bool)`  
+Turns on or off walking engine (first plays the walking stance action)
+
+`socket.emit('walking', {x:x, y:y})`  
+Takes json element in x an y integer coords and sends them to the walking engine (-255,255)
+
+
+#### Command options (Server->Client)
+`socket.on('batterylevel', batteryLevel)`
+Gives client current battery level (currently implemented but unsure of results meaning)
+
+
+#### Optional:
 If you would like to build a minimal version of the node server, dev dependencies are required:
 
 `$ npm install --dev`
