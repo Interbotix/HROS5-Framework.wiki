@@ -16,6 +16,26 @@ Please read through the [[Hardware Overview]] before attempting this QuickStart 
 
 We recommend changing your password immediately for security purposes.
 
+### Enable Remote Desktop/VNC connection to NUC
+
+1. Turn on Remote Desktop Connections
+
+* Open Terminal
+* `$ vino-preferences`
+* Ensure the following options are checked: 
+
+'Allow other users to view your desktop'
+
+'Allow other users to control your desktop'
+
+* Ensure the following options are **UNchecked**: 
+
+'You must confirm each access to this machine'
+
+2) Disable forced encryption
+
+* `$ gsettings set org.gnome.Vino require-encryption false`
+
 ### Framework Repository Setup
 
 First we must install dependencies for the Framework and clone a fresh copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
@@ -32,12 +52,12 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 
 2) Clone HROS5-Framework Github Repo
 
-* We install the Framework on the root filesystem. Because we're crazy like that.
-* Open Terminal, change directory to filesystem root: `$ cd /`
+* We install the Framework into the home folder.
+* Open Terminal, change directory to home folder: `$ cd ~`
 
 `$ sudo git clone https://github.com/Interbotix/HROS5-Framework.git`
 
-* Change directory to HROS5-Framework: `$ cd /HROS5-Framework`
+* Change directory to HROS5-Framework: `$ cd ~/HROS5-Framework`
 * Set file permissions for the Framework directory: `$ sudo chown -R robot.robot .`
 
 ### Build Framework Libraries & Projects
