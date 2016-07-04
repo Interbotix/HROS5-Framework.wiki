@@ -36,6 +36,10 @@ We recommend changing your password immediately for security purposes.
 
 * `$ gsettings set org.gnome.Vino require-encryption false`
 
+3) Install SSH
+
+* `$ sudo apt-get install ssh`
+
 ### Framework Repository Setup
 
 First we must install dependencies for the Framework and clone a fresh copy of the repo onto the root filesystem. We use Git to handle our repositories. [Click here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) for more information on using Git.
