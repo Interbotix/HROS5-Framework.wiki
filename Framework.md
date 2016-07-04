@@ -1,1 +1,1 @@
-test
+The Framework folder contains the core Darwin-OP/HR-OS5 Framework source code, written in C++ and OS independent.
