@@ -36,9 +36,15 @@ We recommend changing your password immediately for security purposes.
 
 * `$ gsettings set org.gnome.Vino require-encryption false`
 
-3) Install SSH
+3) Optional - Install SSH
 
 * `$ sudo apt-get install ssh`
+
+4) Optional - Setup Network Share on Robot
+
+Setup Network Share on Robot for direct file/repo access over network. Works well in conjunction with SSH if you don't want to use a full VNC desktop connection,. 
+
+* [This](http://ubuntuhandbook.org/index.php/2015/02/share-a-folder-in-ubuntu-14-04/) is a good article that explains this.
 
 ### Framework Repository Setup
 
@@ -59,10 +65,10 @@ First we must install dependencies for the Framework and clone a fresh copy of t
 * We install the Framework into the home folder.
 * Open Terminal, change directory to home folder: `$ cd ~`
 
-`$ sudo git clone https://github.com/Interbotix/HROS5-Framework.git`
+`$ git clone https://github.com/Interbotix/HROS5-Framework.git`
 
 * Change directory to HROS5-Framework: `$ cd ~/HROS5-Framework`
-* Set file permissions for the Framework directory: `$ sudo chown -R robot.robot .`
+* Optional - Set file permissions for the Framework directory: `$ sudo chown -R robot.robot .`
 
 ### Build Framework Libraries & Projects
 
