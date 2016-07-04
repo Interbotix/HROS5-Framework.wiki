@@ -42,9 +42,7 @@ We recommend changing your password immediately for security purposes.
 
 4) Optional - Setup Network Share on Robot
 
-Setup Network Share on Robot for direct file/repo access over network. Works well in conjunction with SSH if you don't want to use a full VNC desktop connection,. 
-
-* [This](http://ubuntuhandbook.org/index.php/2015/02/share-a-folder-in-ubuntu-14-04/) is a good article that explains this.
+Setup a network share folder (such as your robot's Home folder) for direct file/repo access over network. Works well in conjunction with SSH if you don't want to use a full VNC desktop connection,. [This](http://ubuntuhandbook.org/index.php/2015/02/share-a-folder-in-ubuntu-14-04/) is a good article that explains this.
 
 ### Framework Repository Setup
 
